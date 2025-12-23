@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Abstimmungsterminal</title>
+
+<style>
+body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background: black;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    margin: 8px 0;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+
+.ja { background: green; }
+.nein { background: red; }
+.enthaltung { background: yellow; }
+.bestaetigen { background: blue; }
+.abbrechen { background: orange; }
+.mikro { background: gray; }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <button class="ja">JA</button>
+    <button class="nein">NEIN</button>
+    <button class="enthaltung">ENTHALTUNG</button>
+    <button class="mikro">MIKROFON</button>
+    <button class="bestaetigen">BESTÄTIGEN</button>
+    <button class="abbrechen">ABBRECHEN</button>
+</div>
+
+</body>
+</html>
